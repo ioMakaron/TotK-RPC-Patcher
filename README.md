@@ -13,6 +13,7 @@ location name, Link's health, the map-compass coordinates and an idle indicator.
 single self-contained executable, detects the installed game automatically and supports a full rollback.
 
 - [Features](#features)
+- [Screenshots](#screenshots)
 - [Requirements](#requirements)
 - [Installation](#installation)
 - [Usage](#usage)
@@ -40,6 +41,16 @@ single self-contained executable, detects the installed game automatically and s
 - Opening the inventory, the map or the pause menu does not override the status.
 - Every part of the status is disabled by a separate `totk.ini` key, no rebuild required.
 - All modified files are restored from the `*.orig` backups in a single action.
+
+## Screenshots
+
+<p align="center">
+  <img src="docs/loadingEN.jpg" width="400" alt="Loading status">
+  <img src="docs/menuEN.jpg" width="400" alt="Main menu status">
+  <img src="docs/playingEN.jpg" width="400" alt="Playing status">
+</p>
+
+
 
 ## Requirements
 
